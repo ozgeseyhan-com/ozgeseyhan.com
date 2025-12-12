@@ -1,0 +1,1 @@
+# ozgeseyhan.com
